@@ -1,0 +1,175 @@
+{
+  "name": "SAIDGYM Pro Powerbuilding",
+  "goal": "Force et hypertrophie",
+  "weeks": [
+    {
+      "week": 1,
+      "focus": "Adaptation",
+      "strength": {
+        "sets": 4,
+        "reps": "6",
+        "rir": 3
+      },
+      "hypertrophy": {
+        "sets": 3,
+        "reps": "12",
+        "rir": 3
+      },
+      "deload": false
+    },
+    {
+      "week": 2,
+      "focus": "Volume",
+      "strength": {
+        "sets": 4,
+        "reps": "6",
+        "rir": 2
+      },
+      "hypertrophy": {
+        "sets": 3,
+        "reps": "12",
+        "rir": 2
+      },
+      "deload": false
+    },
+    {
+      "week": 3,
+      "focus": "Progression",
+      "strength": {
+        "sets": 4,
+        "reps": "5",
+        "rir": 2
+      },
+      "hypertrophy": {
+        "sets": 4,
+        "reps": "10",
+        "rir": 2
+      },
+      "deload": false
+    },
+    {
+      "week": 4,
+      "focus": "Intensification",
+      "strength": {
+        "sets": 4,
+        "reps": "4",
+        "rir": 2
+      },
+      "hypertrophy": {
+        "sets": 4,
+        "reps": "8-10",
+        "rir": 2
+      },
+      "deload": false
+    },
+    {
+      "week": 5,
+      "focus": "Deload",
+      "strength": {
+        "sets": 2,
+        "reps": "5",
+        "rir": 4
+      },
+      "hypertrophy": {
+        "sets": 2,
+        "reps": "10",
+        "rir": 4
+      },
+      "deload": true
+    },
+    {
+      "week": 6,
+      "focus": "Reprise",
+      "strength": {
+        "sets": 4,
+        "reps": "4",
+        "rir": 2
+      },
+      "hypertrophy": {
+        "sets": 3,
+        "reps": "8-12",
+        "rir": 2
+      },
+      "deload": false
+    },
+    {
+      "week": 7,
+      "focus": "Force",
+      "strength": {
+        "sets": 4,
+        "reps": "3",
+        "rir": 1
+      },
+      "hypertrophy": {
+        "sets": 3,
+        "reps": "8-12",
+        "rir": 2
+      },
+      "deload": false
+    },
+    {
+      "week": 8,
+      "focus": "Bilan controle",
+      "strength": {
+        "sets": 3,
+        "reps": "3-5",
+        "rir": 2
+      },
+      "hypertrophy": {
+        "sets": 3,
+        "reps": "10",
+        "rir": 2
+      },
+      "deload": false
+    }
+  ],
+  "days": [
+    {
+      "day": "Lundi",
+      "name": "Haut du corps - Force",
+      "exercises": [
+        "Développé couché",
+        "Tractions lestées",
+        "Développé militaire",
+        "Rowing barre",
+        "Extension triceps"
+      ]
+    },
+    {
+      "day": "Mardi",
+      "name": "Bas du corps - Force",
+      "exercises": [
+        "Squat",
+        "Soulevé de terre",
+        "Presse à cuisses",
+        "Leg curl",
+        "Gainage"
+      ]
+    },
+    {
+      "day": "Jeudi",
+      "name": "Haut du corps - Hypertrophie",
+      "exercises": [
+        "Développé incliné",
+        "Tirage vertical",
+        "Rowing assis",
+        "Élévations latérales",
+        "Curl biceps",
+        "Extension triceps"
+      ]
+    },
+    {
+      "day": "Vendredi",
+      "name": "Bas du corps - Hypertrophie",
+      "exercises": [
+        "Hack squat",
+        "Soulevé de terre roumain",
+        "Fentes bulgares",
+        "Leg extension",
+        "Leg curl",
+        "Mollets"
+      ]
+    }
+  ],
+  "note": "Fichier de spécification SAIDGYM, non importé automatiquement par GymMane."
+}
